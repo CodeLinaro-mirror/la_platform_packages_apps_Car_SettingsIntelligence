@@ -25,10 +25,6 @@ import com.android.settings.intelligence.search.indexing.PreIndexData;
  */
 public class CarIndexDataConverter extends IndexDataConverter {
 
-    public CarIndexDataConverter() {
-        super();
-    }
-
     @Override
     protected IndexData.Builder getIndexDataBuilder() {
         return new CarIndexData.Builder();
